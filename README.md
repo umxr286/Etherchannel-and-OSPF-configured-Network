@@ -17,5 +17,3 @@ Configuration of router
 5. no shutdown
 6. end
 
-7. 
-
